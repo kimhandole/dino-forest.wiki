@@ -1,6 +1,6 @@
 # endless-runner
 ## Background
-Infinite runner is one of the endless runner games. The player gets points for running longer distances.
+This is a clone of google chrome t-rex endless runner game. The player gets points for running longer distances.
 
 ## Functionality & MVP
 Users will be able to:
